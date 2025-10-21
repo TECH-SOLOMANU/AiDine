@@ -1,0 +1,44 @@
+🤚 AI DINING GESTURE PRESENTATION - QUICK REFERENCE
+========================================================
+
+🎯 GESTURE CONTROLS (Remember these!):
+• ✊ FIST = SELECT item
+• 👉 POINT RIGHT = NEXT item  
+• 👈 POINT LEFT = PREVIOUS item
+• ✋ OPEN PALM = CANCEL selection
+• ✌️ PEACE SIGN = CONFIRM order
+
+⌨️ BACKUP KEYBOARD CONTROLS:
+• SPACE = Toggle camera ON/OFF
+• N = Next item
+• P = Previous item  
+• S = Select item
+• C = Cancel last selection
+• Q = Quit
+
+🎭 PRESENTATION FLOW:
+1. Run: py presentation_controller.py
+2. Choose demo mode (1-5)
+3. Follow on-screen instructions
+4. Return to menu with CTRL+C
+
+🔧 TROUBLESHOOTING DURING DEMO:
+• Camera not working? Press SPACE to restart
+• Gestures not detected? Use keyboard backup
+• Wrong gesture? Wait 1 second, try again
+• Bad lighting? Move closer to light source
+
+💡 PRESENTATION TIPS:
+• Practice gestures beforehand with: py gesture_practice.py
+• Hold each gesture for 2-3 seconds
+• Announce each gesture before doing it
+• Keep hand in center of camera view
+• Have good lighting on your hands
+
+🚀 DEMO SEQUENCE:
+1. Face Detection (py main.py) - Show auto-launch
+2. AR Menu (py ar_menu.py) - Show gesture control
+3. Hologram (py quick_hologram.py) - Show pyramid effect
+4. Invite audience to try gestures!
+
+🎪 QUICK START: py presentation_controller.py

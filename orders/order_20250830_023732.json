@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-08-30T02:37:32.345947",
+  "items": [
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    }
+  ],
+  "total_cost": 103.91999999999999,
+  "status": "confirmed"
+}

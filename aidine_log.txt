@@ -1,0 +1,829 @@
+[2025-08-28 16:17:29] Test log message
+[2025-08-28 16:17:29] Gesture recognizer initialized
+[2025-08-28 16:17:29] Gesture recognizer cleaned up
+[2025-08-28 16:17:32] Gesture recognizer initialized
+[2025-08-28 16:17:39] Gesture recognizer cleaned up
+[2025-08-28 16:18:00] Face detector initialized
+[2025-08-28 16:18:00] AI Dining System initialized
+[2025-08-28 16:18:01] Face detection started
+[2025-08-28 16:18:04] Person detected! (after 30 consecutive detections)
+[2025-08-28 16:18:04] Launching menu UI...
+[2025-08-28 16:18:04] Menu UI launched successfully
+[2025-08-28 16:18:07] Menu opened in browser
+[2025-08-28 16:18:13] Gesture recognizer initialized
+[2025-08-28 16:18:13] Gesture controller initialized
+[2025-08-28 16:18:14] Menu UI initialized
+[2025-08-28 16:18:16] Gesture recognizer initialized
+[2025-08-28 16:18:16] Gesture controller initialized
+[2025-08-28 16:18:16] Menu UI initialized
+[2025-08-28 16:18:18] Gesture recognizer initialized
+[2025-08-28 16:18:18] Gesture controller initialized
+[2025-08-28 16:18:18] Menu UI initialized
+[2025-08-28 16:18:21] Gesture recognizer initialized
+[2025-08-28 16:18:21] Gesture controller initialized
+[2025-08-28 16:18:21] Menu UI initialized
+[2025-08-28 16:18:23] Gesture recognizer initialized
+[2025-08-28 16:18:23] Gesture controller initialized
+[2025-08-28 16:18:23] Menu UI initialized
+[2025-08-28 16:18:25] Gesture recognizer initialized
+[2025-08-28 16:18:25] Gesture controller initialized
+[2025-08-28 16:18:25] Menu UI initialized
+[2025-08-28 16:18:25] Gesture recognizer initialized
+[2025-08-28 16:18:25] Gesture controller initialized
+[2025-08-28 16:18:25] Menu UI initialized
+[2025-08-28 16:18:26] Camera started
+[2025-08-28 16:18:28] Gesture recognizer cleaned up
+[2025-08-28 16:18:28] Camera stopped
+[2025-08-28 16:18:28] Gesture recognizer initialized
+[2025-08-28 16:18:28] Gesture controller initialized
+[2025-08-28 16:18:28] Menu UI initialized
+[2025-08-28 16:18:28] Gesture recognizer initialized
+[2025-08-28 16:18:28] Gesture controller initialized
+[2025-08-28 16:18:28] Menu UI initialized
+[2025-08-28 16:18:28] Camera started
+[2025-08-28 16:18:29] Gesture recognizer initialized
+[2025-08-28 16:18:29] Gesture controller initialized
+[2025-08-28 16:18:29] Menu UI initialized
+[2025-08-28 16:18:29] Camera started
+[2025-08-28 16:18:31] Gesture recognizer cleaned up
+[2025-08-28 16:18:31] Camera stopped
+[2025-08-28 16:18:31] Gesture recognizer initialized
+[2025-08-28 16:18:31] Gesture controller initialized
+[2025-08-28 16:18:31] Menu UI initialized
+[2025-08-28 16:18:31] Camera started
+[2025-08-28 16:18:32] Gesture recognizer cleaned up
+[2025-08-28 16:18:32] Camera stopped
+[2025-08-28 16:18:32] Gesture recognizer initialized
+[2025-08-28 16:18:32] Gesture controller initialized
+[2025-08-28 16:18:32] Menu UI initialized
+[2025-08-28 16:18:32] Camera started
+[2025-08-28 16:18:32] Gesture recognizer initialized
+[2025-08-28 16:18:32] Gesture controller initialized
+[2025-08-28 16:18:32] Menu UI initialized
+[2025-08-28 16:18:32] Camera started
+[2025-08-28 16:18:32] Gesture recognizer initialized
+[2025-08-28 16:18:32] Gesture controller initialized
+[2025-08-28 16:18:32] Menu UI initialized
+[2025-08-28 16:18:33] Camera started
+[2025-08-28 16:18:33] Gesture recognizer initialized
+[2025-08-28 16:18:33] Gesture controller initialized
+[2025-08-28 16:18:33] Menu UI initialized
+[2025-08-28 16:18:33] Camera started
+[2025-08-28 16:18:35] Camera stopped
+[2025-08-28 16:18:35] Gesture recognizer cleaned up
+[2025-08-28 16:18:36] Camera stopped
+[2025-08-28 16:18:36] Camera stopped
+[2025-08-28 16:18:37] Camera stopped
+[2025-08-28 16:18:37] Camera stopped
+[2025-08-28 16:18:37] Gesture recognizer initialized
+[2025-08-28 16:18:37] Gesture controller initialized
+[2025-08-28 16:18:37] Menu UI initialized
+[2025-08-28 16:18:37] Gesture recognizer cleaned up
+[2025-08-28 16:18:37] Gesture recognizer cleaned up
+[2025-08-28 16:18:37] Gesture recognizer cleaned up
+[2025-08-28 16:18:38] Gesture recognizer cleaned up
+[2025-08-28 16:18:39] Gesture recognizer initialized
+[2025-08-28 16:18:39] Gesture controller initialized
+[2025-08-28 16:18:39] Menu UI initialized
+[2025-08-28 16:18:41] Gesture recognizer initialized
+[2025-08-28 16:18:41] Gesture controller initialized
+[2025-08-28 16:18:41] Menu UI initialized
+[2025-08-28 16:18:43] Gesture recognizer initialized
+[2025-08-28 16:18:43] Gesture controller initialized
+[2025-08-28 16:18:43] Menu UI initialized
+[2025-08-28 16:18:43] Camera started
+[2025-08-28 16:18:44] Gesture recognizer initialized
+[2025-08-28 16:18:44] Gesture controller initialized
+[2025-08-28 16:18:44] Menu UI initialized
+[2025-08-28 16:18:44] Camera started
+[2025-08-28 16:18:44] Gesture recognizer initialized
+[2025-08-28 16:18:44] Gesture controller initialized
+[2025-08-28 16:18:44] Menu UI initialized
+[2025-08-28 16:18:44] Gesture recognizer initialized
+[2025-08-28 16:18:44] Gesture controller initialized
+[2025-08-28 16:18:44] Gesture controller initialized
+[2025-08-28 16:18:45] Menu UI initialized
+[2025-08-28 16:18:45] Camera started
+[2025-08-28 16:18:46] Camera stopped
+[2025-08-28 16:18:47] Gesture recognizer cleaned up
+[2025-08-28 16:18:47] Camera stopped
+[2025-08-28 16:18:47] Gesture recognizer cleaned up
+[2025-08-28 16:18:48] Gesture recognizer cleaned up
+[2025-08-28 16:18:48] Camera stopped
+[2025-08-28 16:18:48] Gesture recognizer initialized
+[2025-08-28 16:18:48] Gesture controller initialized
+[2025-08-28 16:18:48] Menu UI initialized
+[2025-08-28 16:18:50] Gesture recognizer initialized
+[2025-08-28 16:18:50] Gesture controller initialized
+[2025-08-28 16:18:50] Menu UI initialized
+[2025-08-28 16:18:52] Gesture recognizer initialized
+[2025-08-28 16:18:52] Gesture controller initialized
+[2025-08-28 16:18:52] Menu UI initialized
+[2025-08-28 16:18:54] Gesture recognizer initialized
+[2025-08-28 16:18:54] Gesture controller initialized
+[2025-08-28 16:18:54] Menu UI initialized
+[2025-08-28 16:18:56] Gesture recognizer initialized
+[2025-08-28 16:18:56] Gesture controller initialized
+[2025-08-28 16:18:56] Menu UI initialized
+[2025-08-28 16:18:58] Gesture recognizer initialized
+[2025-08-28 16:18:58] Gesture controller initialized
+[2025-08-28 16:18:58] Menu UI initialized
+[2025-08-28 16:18:59] Menu already active
+[2025-08-28 16:19:01] Gesture recognizer initialized
+[2025-08-28 16:19:01] Gesture controller initialized
+[2025-08-28 16:19:01] Menu UI initialized
+[2025-08-28 16:19:03] Gesture recognizer initialized
+[2025-08-28 16:19:03] Gesture controller initialized
+[2025-08-28 16:19:03] Menu UI initialized
+[2025-08-28 16:19:05] Gesture recognizer initialized
+[2025-08-28 16:19:05] Gesture controller initialized
+[2025-08-28 16:19:05] Menu UI initialized
+[2025-08-28 16:19:07] Gesture recognizer initialized
+[2025-08-28 16:19:07] Gesture controller initialized
+[2025-08-28 16:19:07] Menu UI initialized
+[2025-08-28 16:19:09] Gesture recognizer initialized
+[2025-08-28 16:19:09] Gesture controller initialized
+[2025-08-28 16:19:09] Menu UI initialized
+[2025-08-28 16:19:11] Gesture recognizer initialized
+[2025-08-28 16:19:11] Gesture controller initialized
+[2025-08-28 16:19:11] Menu UI initialized
+[2025-08-28 16:19:13] Gesture recognizer initialized
+[2025-08-28 16:19:13] Gesture controller initialized
+[2025-08-28 16:19:13] Menu UI initialized
+[2025-08-28 16:19:16] Gesture recognizer initialized
+[2025-08-28 16:19:16] Gesture controller initialized
+[2025-08-28 16:19:16] Menu UI initialized
+[2025-08-28 16:19:18] Gesture recognizer initialized
+[2025-08-28 16:19:18] Gesture controller initialized
+[2025-08-28 16:19:18] Menu UI initialized
+[2025-08-28 16:19:20] Gesture recognizer initialized
+[2025-08-28 16:19:20] Gesture controller initialized
+[2025-08-28 16:19:20] Menu UI initialized
+[2025-08-28 16:19:22] Gesture recognizer initialized
+[2025-08-28 16:19:22] Gesture controller initialized
+[2025-08-28 16:19:22] Menu UI initialized
+[2025-08-28 16:19:24] Gesture recognizer initialized
+[2025-08-28 16:19:24] Gesture controller initialized
+[2025-08-28 16:19:24] Menu UI initialized
+[2025-08-28 16:19:26] Gesture recognizer initialized
+[2025-08-28 16:19:26] Gesture controller initialized
+[2025-08-28 16:19:26] Menu UI initialized
+[2025-08-28 16:19:28] Gesture recognizer initialized
+[2025-08-28 16:19:28] Gesture controller initialized
+[2025-08-28 16:19:28] Menu UI initialized
+[2025-08-28 16:19:30] Gesture recognizer initialized
+[2025-08-28 16:19:30] Gesture controller initialized
+[2025-08-28 16:19:30] Menu UI initialized
+[2025-08-28 16:19:33] Gesture recognizer initialized
+[2025-08-28 16:19:33] Gesture controller initialized
+[2025-08-28 16:19:33] Menu UI initialized
+[2025-08-28 16:19:33] Menu already active
+[2025-08-28 16:19:37] Gesture recognizer initialized
+[2025-08-28 16:19:37] Gesture controller initialized
+[2025-08-28 16:19:38] Menu UI initialized
+[2025-08-28 16:19:38] Camera started
+[2025-08-28 16:19:39] Gesture recognizer initialized
+[2025-08-28 16:19:39] Gesture controller initialized
+[2025-08-28 16:19:39] Menu UI initialized
+[2025-08-28 16:19:39] Camera started
+[2025-08-28 16:19:40] Gesture recognizer cleaned up
+[2025-08-28 16:19:40] Camera stopped
+[2025-08-28 16:19:41] Gesture recognizer cleaned up
+[2025-08-28 16:19:41] Camera stopped
+[2025-08-28 16:19:41] Gesture recognizer initialized
+[2025-08-28 16:19:41] Gesture controller initialized
+[2025-08-28 16:19:41] Menu UI initialized
+[2025-08-28 16:19:43] Gesture recognizer initialized
+[2025-08-28 16:19:43] Gesture controller initialized
+[2025-08-28 16:19:43] Menu UI initialized
+[2025-08-28 16:19:45] Gesture recognizer initialized
+[2025-08-28 16:19:45] Gesture controller initialized
+[2025-08-28 16:19:45] Menu UI initialized
+[2025-08-28 16:19:48] Gesture recognizer initialized
+[2025-08-28 16:19:48] Gesture controller initialized
+[2025-08-28 16:19:48] Menu UI initialized
+[2025-08-28 16:19:50] Gesture recognizer initialized
+[2025-08-28 16:19:50] Gesture controller initialized
+[2025-08-28 16:19:50] Menu UI initialized
+[2025-08-28 16:19:50] Gesture recognizer initialized
+[2025-08-28 16:19:50] Gesture controller initialized
+[2025-08-28 16:19:50] Menu UI initialized
+[2025-08-28 16:19:50] Camera started
+[2025-08-28 16:19:52] Gesture recognizer initialized
+[2025-08-28 16:19:52] Gesture controller initialized
+[2025-08-28 16:19:52] Menu UI initialized
+[2025-08-28 16:19:52] Gesture recognizer cleaned up
+[2025-08-28 16:19:52] Camera stopped
+[2025-08-28 16:19:54] Gesture recognizer initialized
+[2025-08-28 16:19:54] Gesture controller initialized
+[2025-08-28 16:19:54] Menu UI initialized
+[2025-08-28 16:20:05] Gesture recognizer initialized
+[2025-08-28 16:20:05] Gesture controller initialized
+[2025-08-28 16:20:05] Menu UI initialized
+[2025-08-28 16:20:05] Gesture recognizer initialized
+[2025-08-28 16:20:05] Gesture controller initialized
+[2025-08-28 16:20:05] Menu UI initialized
+[2025-08-28 16:20:06] Gesture recognizer initialized
+[2025-08-28 16:20:06] Gesture controller initialized
+[2025-08-28 16:20:07] Menu UI initialized
+[2025-08-28 16:20:07] Camera started
+[2025-08-28 16:20:08] Gesture recognizer initialized
+[2025-08-28 16:20:08] Gesture controller initialized
+[2025-08-28 16:20:08] Menu UI initialized
+[2025-08-28 16:20:08] Camera started
+[2025-08-28 16:20:08] Gesture recognizer initialized
+[2025-08-28 16:20:08] Gesture controller initialized
+[2025-08-28 16:20:08] Menu UI initialized
+[2025-08-28 16:20:08] Camera started
+[2025-08-28 16:20:08] Gesture recognizer initialized
+[2025-08-28 16:20:08] Gesture controller initialized
+[2025-08-28 16:20:08] Menu UI initialized
+[2025-08-28 16:20:08] Camera started
+[2025-08-28 16:20:08] Gesture recognizer initialized
+[2025-08-28 16:20:08] Gesture controller initialized
+[2025-08-28 16:20:08] Menu UI initialized
+[2025-08-28 16:20:08] Camera started
+[2025-08-28 16:20:09] Gesture recognizer initialized
+[2025-08-28 16:20:09] Gesture controller initialized
+[2025-08-28 16:20:09] Menu UI initialized
+[2025-08-28 16:20:09] Camera started
+[2025-08-28 16:20:09] Gesture recognizer initialized
+[2025-08-28 16:20:09] Gesture controller initialized
+[2025-08-28 16:20:09] Menu UI initialized
+[2025-08-28 16:20:09] Camera started
+[2025-08-28 16:20:09] Gesture recognizer initialized
+[2025-08-28 16:20:09] Gesture controller initialized
+[2025-08-28 16:20:09] Menu UI initialized
+[2025-08-28 16:20:09] Camera started
+[2025-08-28 16:20:09] Gesture recognizer cleaned up
+[2025-08-28 16:20:09] Camera stopped
+[2025-08-28 16:20:12] Camera stopped
+[2025-08-28 16:20:12] Camera stopped
+[2025-08-28 16:20:12] Camera stopped
+[2025-08-28 16:20:12] Camera stopped
+[2025-08-28 16:20:13] Camera stopped
+[2025-08-28 16:20:13] Camera stopped
+[2025-08-28 16:20:13] Camera stopped
+[2025-08-28 16:20:14] Gesture recognizer initialized
+[2025-08-28 16:20:14] Gesture controller initialized
+[2025-08-28 16:20:14] Menu UI initialized
+[2025-08-28 16:20:14] Gesture recognizer cleaned up
+[2025-08-28 16:20:15] Gesture recognizer cleaned up
+[2025-08-28 16:20:15] Gesture recognizer cleaned up
+[2025-08-28 16:20:15] Gesture recognizer cleaned up
+[2025-08-28 16:20:16] Gesture recognizer cleaned up
+[2025-08-28 16:20:16] Gesture recognizer initialized
+[2025-08-28 16:20:16] Gesture controller initialized
+[2025-08-28 16:20:16] Menu UI initialized
+[2025-08-28 16:20:16] Gesture recognizer cleaned up
+[2025-08-28 16:20:16] Gesture recognizer cleaned up
+[2025-08-28 16:20:18] Gesture recognizer initialized
+[2025-08-28 16:20:18] Gesture controller initialized
+[2025-08-28 16:20:18] Menu UI initialized
+[2025-08-28 16:20:20] Gesture recognizer initialized
+[2025-08-28 16:20:20] Gesture controller initialized
+[2025-08-28 16:20:20] Menu UI initialized
+[2025-08-28 16:20:22] Gesture recognizer initialized
+[2025-08-28 16:20:22] Gesture controller initialized
+[2025-08-28 16:20:22] Menu UI initialized
+[2025-08-28 16:20:24] Gesture recognizer initialized
+[2025-08-28 16:20:24] Gesture controller initialized
+[2025-08-28 16:20:24] Menu UI initialized
+[2025-08-28 16:20:27] Gesture recognizer initialized
+[2025-08-28 16:20:27] Gesture controller initialized
+[2025-08-28 16:20:27] Menu UI initialized
+[2025-08-28 16:20:29] Gesture recognizer initialized
+[2025-08-28 16:20:29] Gesture controller initialized
+[2025-08-28 16:20:29] Menu UI initialized
+[2025-08-28 16:20:31] Gesture recognizer initialized
+[2025-08-28 16:20:31] Gesture controller initialized
+[2025-08-28 16:20:31] Menu UI initialized
+[2025-08-28 16:20:33] Gesture recognizer initialized
+[2025-08-28 16:20:33] Gesture controller initialized
+[2025-08-28 16:20:33] Menu UI initialized
+[2025-08-28 16:20:35] Gesture recognizer initialized
+[2025-08-28 16:20:35] Gesture controller initialized
+[2025-08-28 16:20:35] Menu UI initialized
+[2025-08-28 16:20:38] Gesture recognizer initialized
+[2025-08-28 16:20:38] Gesture controller initialized
+[2025-08-28 16:20:38] Menu UI initialized
+[2025-08-28 16:20:40] Gesture recognizer initialized
+[2025-08-28 16:20:40] Gesture controller initialized
+[2025-08-28 16:20:40] Menu UI initialized
+[2025-08-28 16:20:42] Gesture recognizer initialized
+[2025-08-28 16:20:42] Gesture controller initialized
+[2025-08-28 16:20:42] Menu UI initialized
+[2025-08-28 16:20:44] Gesture recognizer initialized
+[2025-08-28 16:20:44] Gesture controller initialized
+[2025-08-28 16:20:44] Menu UI initialized
+[2025-08-28 16:20:46] Gesture recognizer initialized
+[2025-08-28 16:20:46] Gesture controller initialized
+[2025-08-28 16:20:46] Menu UI initialized
+[2025-08-28 16:20:49] Gesture recognizer initialized
+[2025-08-28 16:20:49] Gesture controller initialized
+[2025-08-28 16:20:49] Menu UI initialized
+[2025-08-28 16:20:51] Gesture recognizer initialized
+[2025-08-28 16:20:51] Gesture controller initialized
+[2025-08-28 16:20:51] Menu UI initialized
+[2025-08-28 16:20:53] Gesture recognizer initialized
+[2025-08-28 16:20:53] Gesture controller initialized
+[2025-08-28 16:20:53] Menu UI initialized
+[2025-08-28 16:20:55] Gesture recognizer initialized
+[2025-08-28 16:20:55] Gesture controller initialized
+[2025-08-28 16:20:55] Menu UI initialized
+[2025-08-28 16:20:57] Gesture recognizer initialized
+[2025-08-28 16:20:57] Gesture controller initialized
+[2025-08-28 16:20:57] Menu UI initialized
+[2025-08-28 16:21:00] Gesture recognizer initialized
+[2025-08-28 16:21:00] Gesture controller initialized
+[2025-08-28 16:21:00] Menu UI initialized
+[2025-08-28 16:21:02] Gesture recognizer initialized
+[2025-08-28 16:21:02] Gesture controller initialized
+[2025-08-28 16:21:02] Menu UI initialized
+[2025-08-28 16:21:04] Gesture recognizer initialized
+[2025-08-28 16:21:04] Gesture controller initialized
+[2025-08-28 16:21:04] Menu UI initialized
+[2025-08-28 16:21:06] Gesture recognizer initialized
+[2025-08-28 16:21:06] Gesture controller initialized
+[2025-08-28 16:25:31] Menu already active
+[2025-08-28 16:25:35] Manual menu close requested
+[2025-08-28 16:25:35] Menu UI closed
+[2025-08-28 16:25:40] Quit key pressed
+[2025-08-28 16:25:40] Face detection stopped
+[2025-08-28 16:25:40] System shutdown
+[2025-08-28 16:27:27] Face detector initialized
+[2025-08-28 16:27:27] AI Dining System initialized
+[2025-08-28 16:27:28] Face detection started
+[2025-08-28 16:27:32] Person detected! (after 30 consecutive detections)
+[2025-08-28 16:27:32] Launching OpenCV menu UI...
+[2025-08-28 16:27:32] OpenCV Menu UI launched successfully
+[2025-08-28 16:27:32] Gesture recognizer initialized
+[2025-08-28 16:27:32] Gesture controller initialized
+[2025-08-28 16:27:32] OpenCV Menu UI initialized
+[2025-08-28 16:27:32] Menu UI started
+[2025-08-28 16:34:21] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:34:53] Gesture recognizer cleaned up
+[2025-08-28 16:35:33] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:35:33] Gesture controller initialized with reduced cooldown
+[2025-08-28 16:35:33] OpenCV Menu UI initialized
+[2025-08-28 16:35:33] Menu UI started
+[2025-08-28 16:37:39] Face detector initialized
+[2025-08-28 16:37:39] AI Dining System initialized
+[2025-08-28 16:37:40] Face detection started
+[2025-08-28 16:37:43] Person detected! (after 30 consecutive detections)
+[2025-08-28 16:37:43] Launching OpenCV menu UI...
+[2025-08-28 16:37:43] OpenCV Menu UI launched successfully
+[2025-08-28 16:37:43] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:37:43] Gesture controller initialized with reduced cooldown
+[2025-08-28 16:37:43] OpenCV Menu UI initialized
+[2025-08-28 16:37:43] Menu UI started
+[2025-08-28 16:37:57] Quit key pressed
+[2025-08-28 16:46:43] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:46:47] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:47:00] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:47:03] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:47:03] Gesture detected: Pointing_Forward (confidence: 0.80)
+[2025-08-28 16:47:04] Gesture detected: Pointing_Left (confidence: 0.85)
+[2025-08-28 16:47:05] Gesture detected: Peace (confidence: 0.95)
+[2025-08-28 16:47:06] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-28 16:47:09] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:47:10] Gesture recognizer cleaned up
+[2025-08-28 16:47:47] Face detector initialized
+[2025-08-28 16:47:47] AI Dining System initialized
+[2025-08-28 16:47:48] Face detection started
+[2025-08-28 16:47:51] Person detected! (after 30 consecutive detections)
+[2025-08-28 16:47:51] Launching OpenCV menu UI...
+[2025-08-28 16:47:51] OpenCV Menu UI launched successfully
+[2025-08-28 16:47:51] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:47:51] Gesture controller initialized with reduced cooldown
+[2025-08-28 16:47:51] OpenCV Menu UI initialized
+[2025-08-28 16:47:51] Menu UI started
+[2025-08-28 16:49:50] Person left the table
+[2025-08-28 16:49:59] Person detected! (after 30 consecutive detections)
+[2025-08-28 16:50:15] Camera started for menu
+[2025-08-28 16:50:15] Failed to read from camera
+[2025-08-28 16:50:16] Camera stopped
+[2025-08-28 16:51:45] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:51:45] Gesture controller initialized with reduced cooldown
+[2025-08-28 16:51:45] OpenCV Menu UI initialized
+[2025-08-28 16:51:46] Menu UI started
+[2025-08-28 16:51:56] Camera started for menu
+[2025-08-28 16:51:59] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:51:59] No items to cancel
+[2025-08-28 16:51:59] Action: Cancelled last selection
+[2025-08-28 16:52:00] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:52:00] Selected: Pizza - $12.99
+[2025-08-28 16:52:00] Action: Selected Pizza
+[2025-08-28 16:52:01] Selected: Pizza - $12.99
+[2025-08-28 16:52:01] Action: Selected Pizza
+[2025-08-28 16:52:02] Selected: Pizza - $12.99
+[2025-08-28 16:52:02] Action: Selected Pizza
+[2025-08-28 16:52:03] Selected: Pizza - $12.99
+[2025-08-28 16:52:03] Action: Selected Pizza
+[2025-08-28 16:52:03] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:52:04] Cancelled: Pizza
+[2025-08-28 16:52:04] Action: Cancelled last selection
+[2025-08-28 16:52:05] Cancelled: Pizza
+[2025-08-28 16:52:05] Action: Cancelled last selection
+[2025-08-28 16:52:06] Gesture detected: Pointing_Left (confidence: 0.85)
+[2025-08-28 16:52:06] Action: Moved to Exit
+[2025-08-28 16:52:06] Exit selected via gesture
+[2025-08-28 16:52:08] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:52:09] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:52:09] Gesture detected: Peace (confidence: 0.95)
+[2025-08-28 16:52:10] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-28 16:52:10] Gesture detected: Peace (confidence: 0.30)
+[2025-08-28 16:52:11] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-28 16:52:12] Gesture detected: Peace (confidence: 0.30)
+[2025-08-28 16:52:12] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:52:14] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-28 16:52:14] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:52:16] Gesture detected: Pointing_Left (confidence: 0.85)
+[2025-08-28 16:52:19] Gesture detected: Peace (confidence: 0.95)
+[2025-08-28 16:52:20] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-28 16:52:21] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:52:23] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:52:24] Camera stopped
+[2025-08-28 16:52:24] Gesture recognizer cleaned up
+[2025-08-28 16:52:24] Menu UI cleaned up
+[2025-08-28 16:52:24] Menu UI error: cannot unpack non-iterable NoneType object
+[2025-08-28 16:58:50] Gesture recognizer initialized with relaxed settings
+[2025-08-28 16:58:50] Gesture controller initialized with reduced cooldown
+[2025-08-28 16:58:50] OpenCV Menu UI initialized
+[2025-08-28 16:58:50] Menu UI started
+[2025-08-28 16:58:54] Camera started for menu
+[2025-08-28 16:58:58] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:58:58] No items to cancel
+[2025-08-28 16:58:58] Action: Cancelled last selection
+[2025-08-28 16:58:58] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:58:59] Selected: Pizza - $12.99
+[2025-08-28 16:58:59] Action: Selected Pizza
+[2025-08-28 16:58:59] Selected: Pizza - $12.99
+[2025-08-28 16:58:59] Action: Selected Pizza
+[2025-08-28 16:59:00] Gesture detected: Pointing_Right (confidence: 0.85)
+[2025-08-28 16:59:00] Action: Moved to Burger
+[2025-08-28 16:59:01] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:59:01] Selected: Burger - $9.99
+[2025-08-28 16:59:01] Action: Selected Burger
+[2025-08-28 16:59:02] Selected: Burger - $9.99
+[2025-08-28 16:59:02] Action: Selected Burger
+[2025-08-28 16:59:03] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:03] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:03] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:03] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:03] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-28 16:59:03] Selected: Burger - $9.99
+[2025-08-28 16:59:03] Action: Selected Burger
+[2025-08-28 16:59:03] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:03] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:04] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:59:04] Action: Cancelled last selection
+[2025-08-28 16:59:05] Error processing camera frame: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:05] Error in gesture loop: cannot unpack non-iterable NoneType object
+[2025-08-28 16:59:05] Cancelled: Burger
+[2025-08-28 16:59:05] Action: Cancelled last selection
+[2025-08-28 16:59:06] Cancelled: Burger
+[2025-08-28 16:59:06] Action: Cancelled last selection
+[2025-08-28 16:59:06] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:59:07] Selected: Burger - $9.99
+[2025-08-28 16:59:07] Action: Selected Burger
+[2025-08-28 16:59:07] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-28 16:59:08] Cancelled: Burger
+[2025-08-28 16:59:08] Action: Cancelled last selection
+[2025-08-28 16:59:09] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:59:09] Selected: Burger - $9.99
+[2025-08-28 16:59:09] Action: Selected Burger
+[2025-08-28 16:59:10] Selected: Burger - $9.99
+[2025-08-28 16:59:10] Action: Selected Burger
+[2025-08-28 16:59:11] Selected: Burger - $9.99
+[2025-08-28 16:59:11] Action: Selected Burger
+[2025-08-28 16:59:11] Selected: Burger - $9.99
+[2025-08-28 16:59:11] Action: Selected Burger
+[2025-08-28 16:59:12] Selected: Burger - $9.99
+[2025-08-28 16:59:12] Action: Selected Burger
+[2025-08-28 16:59:12] Gesture detected: Peace (confidence: 0.95)
+[2025-08-28 16:59:13] Order saved to orders/order_20250828_165913.json
+[2025-08-28 16:59:13] Order confirmed! Total: $75.93
+[2025-08-28 16:59:13] Action: Order confirmed
+[2025-08-28 16:59:14] Order saved to orders/order_20250828_165914.json
+[2025-08-28 16:59:14] Order confirmed! Total: $75.93
+[2025-08-28 16:59:14] Action: Order confirmed
+[2025-08-28 16:59:15] Order saved to orders/order_20250828_165915.json
+[2025-08-28 16:59:15] Order confirmed! Total: $75.93
+[2025-08-28 16:59:15] Action: Order confirmed
+[2025-08-28 16:59:16] Order saved to orders/order_20250828_165916.json
+[2025-08-28 16:59:16] Order confirmed! Total: $75.93
+[2025-08-28 16:59:16] Action: Order confirmed
+[2025-08-28 16:59:16] Menu reset
+[2025-08-28 16:59:17] Gesture detected: Fist (confidence: 0.90)
+[2025-08-28 16:59:17] Selected: Pizza - $12.99
+[2025-08-28 16:59:17] Action: Selected Pizza
+[2025-08-28 16:59:18] Selected: Pizza - $12.99
+[2025-08-28 16:59:18] Action: Selected Pizza
+[2025-08-28 16:59:19] Selected: Pizza - $12.99
+[2025-08-28 16:59:19] Action: Selected Pizza
+[2025-08-28 16:59:20] Camera stopped
+[2025-08-30 02:19:00] Gesture recognizer initialized with relaxed settings
+[2025-08-30 02:19:00] Gesture controller initialized with reduced cooldown
+[2025-08-30 02:19:00] OpenCV Menu UI initialized
+[2025-08-30 02:19:02] Camera started for menu
+[2025-08-30 02:19:21] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:19:23] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:19:23] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:19:38] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:19:38] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:19:40] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:19:41] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:19:42] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:19:43] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:19:46] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:19:47] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:23:58] Gesture recognizer initialized with relaxed settings
+[2025-08-30 02:23:58] Gesture controller initialized with reduced cooldown
+[2025-08-30 02:23:58] OpenCV Menu UI initialized
+[2025-08-30 02:36:55] Gesture recognizer initialized with relaxed settings
+[2025-08-30 02:36:55] Gesture controller initialized with reduced cooldown
+[2025-08-30 02:36:55] Beautiful Menu UI initialized
+[2025-08-30 02:36:55] Starting Beautiful AI Dining Menu
+[2025-08-30 02:37:13] Beautiful menu camera started
+[2025-08-30 02:37:19] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:37:19] No items to cancel
+[2025-08-30 02:37:19] Action: Cancelled last selection
+[2025-08-30 02:37:20] No items to cancel
+[2025-08-30 02:37:20] Action: Cancelled last selection
+[2025-08-30 02:37:21] No items to cancel
+[2025-08-30 02:37:21] Action: Cancelled last selection
+[2025-08-30 02:37:22] No items to cancel
+[2025-08-30 02:37:22] Action: Cancelled last selection
+[2025-08-30 02:37:23] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:37:23] Selected: Pizza - $12.99
+[2025-08-30 02:37:23] Action: Selected Pizza
+[2025-08-30 02:37:24] Selected: Pizza - $12.99
+[2025-08-30 02:37:24] Action: Selected Pizza
+[2025-08-30 02:37:25] Selected: Pizza - $12.99
+[2025-08-30 02:37:25] Action: Selected Pizza
+[2025-08-30 02:37:26] Selected: Pizza - $12.99
+[2025-08-30 02:37:26] Action: Selected Pizza
+[2025-08-30 02:37:27] Selected: Pizza - $12.99
+[2025-08-30 02:37:27] Action: Selected Pizza
+[2025-08-30 02:37:28] Selected: Pizza - $12.99
+[2025-08-30 02:37:28] Action: Selected Pizza
+[2025-08-30 02:37:29] Selected: Pizza - $12.99
+[2025-08-30 02:37:29] Action: Selected Pizza
+[2025-08-30 02:37:30] Selected: Pizza - $12.99
+[2025-08-30 02:37:30] Action: Selected Pizza
+[2025-08-30 02:37:31] Gesture detected: Peace (confidence: 0.95)
+[2025-08-30 02:37:31] Order saved to orders/order_20250830_023731.json
+[2025-08-30 02:37:31] Order confirmed! Total: $103.92
+[2025-08-30 02:37:31] Action: Order confirmed
+[2025-08-30 02:37:32] Order saved to orders/order_20250830_023732.json
+[2025-08-30 02:37:32] Order confirmed! Total: $103.92
+[2025-08-30 02:37:32] Action: Order confirmed
+[2025-08-30 02:37:32] Gesture detected: Unknown (confidence: 0.30)
+[2025-08-30 02:37:34] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:37:34] Selected: Pizza - $12.99
+[2025-08-30 02:37:34] Action: Selected Pizza
+[2025-08-30 02:37:35] Selected: Pizza - $12.99
+[2025-08-30 02:37:35] Action: Selected Pizza
+[2025-08-30 02:37:36] Selected: Pizza - $12.99
+[2025-08-30 02:37:36] Action: Selected Pizza
+[2025-08-30 02:37:37] Selected: Pizza - $12.99
+[2025-08-30 02:37:37] Action: Selected Pizza
+[2025-08-30 02:37:38] Selected: Pizza - $12.99
+[2025-08-30 02:37:38] Action: Selected Pizza
+[2025-08-30 02:37:39] Selected: Pizza - $12.99
+[2025-08-30 02:37:39] Action: Selected Pizza
+[2025-08-30 02:37:40] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:37:40] Cancelled: Pizza
+[2025-08-30 02:37:40] Action: Cancelled last selection
+[2025-08-30 02:37:41] Cancelled: Pizza
+[2025-08-30 02:37:41] Action: Cancelled last selection
+[2025-08-30 02:37:42] Cancelled: Pizza
+[2025-08-30 02:37:42] Action: Cancelled last selection
+[2025-08-30 02:37:43] Cancelled: Pizza
+[2025-08-30 02:37:43] Action: Cancelled last selection
+[2025-08-30 02:37:44] Cancelled: Pizza
+[2025-08-30 02:37:44] Action: Cancelled last selection
+[2025-08-30 02:37:45] Cancelled: Pizza
+[2025-08-30 02:37:45] Action: Cancelled last selection
+[2025-08-30 02:37:46] Cancelled: Pizza
+[2025-08-30 02:37:46] Action: Cancelled last selection
+[2025-08-30 02:37:46] Cancelled: Pizza
+[2025-08-30 02:37:47] Action: Cancelled last selection
+[2025-08-30 02:37:47] Cancelled: Pizza
+[2025-08-30 02:37:48] Action: Cancelled last selection
+[2025-08-30 02:37:48] Cancelled: Pizza
+[2025-08-30 02:37:48] Action: Cancelled last selection
+[2025-08-30 02:37:49] Cancelled: Pizza
+[2025-08-30 02:37:49] Action: Cancelled last selection
+[2025-08-30 02:37:50] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:37:50] Selected: Pizza - $12.99
+[2025-08-30 02:37:50] Action: Selected Pizza
+[2025-08-30 02:37:51] Selected: Pizza - $12.99
+[2025-08-30 02:37:51] Action: Selected Pizza
+[2025-08-30 02:37:52] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:37:52] Cancelled: Pizza
+[2025-08-30 02:37:52] Action: Cancelled last selection
+[2025-08-30 02:37:53] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:37:53] Selected: Pizza - $12.99
+[2025-08-30 02:37:53] Action: Selected Pizza
+[2025-08-30 02:37:54] Selected: Pizza - $12.99
+[2025-08-30 02:37:54] Action: Selected Pizza
+[2025-08-30 02:37:55] Gesture detected: Open_Palm (confidence: 0.90)
+[2025-08-30 02:37:55] Cancelled: Pizza
+[2025-08-30 02:37:55] Action: Cancelled last selection
+[2025-08-30 02:37:56] Cancelled: Pizza
+[2025-08-30 02:37:56] Action: Cancelled last selection
+[2025-08-30 02:37:57] Cancelled: Pizza
+[2025-08-30 02:37:57] Action: Cancelled last selection
+[2025-08-30 02:37:58] Cancelled: Pizza
+[2025-08-30 02:37:58] Action: Cancelled last selection
+[2025-08-30 02:37:59] Cancelled: Pizza
+[2025-08-30 02:37:59] Action: Cancelled last selection
+[2025-08-30 02:38:00] Cancelled: Pizza
+[2025-08-30 02:38:00] Action: Cancelled last selection
+[2025-08-30 02:38:01] No items to cancel
+[2025-08-30 02:38:01] Action: Cancelled last selection
+[2025-08-30 02:38:02] No items to cancel
+[2025-08-30 02:38:02] Action: Cancelled last selection
+[2025-08-30 02:38:03] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:38:03] Selected: Pizza - $12.99
+[2025-08-30 02:38:03] Action: Selected Pizza
+[2025-08-30 02:38:04] Selected: Pizza - $12.99
+[2025-08-30 02:38:04] Action: Selected Pizza
+[2025-08-30 02:38:05] Selected: Pizza - $12.99
+[2025-08-30 02:38:05] Action: Selected Pizza
+[2025-08-30 02:38:06] Selected: Pizza - $12.99
+[2025-08-30 02:38:06] Action: Selected Pizza
+[2025-08-30 02:38:07] Selected: Pizza - $12.99
+[2025-08-30 02:38:07] Action: Selected Pizza
+[2025-08-30 02:38:08] Selected: Pizza - $12.99
+[2025-08-30 02:38:08] Action: Selected Pizza
+[2025-08-30 02:38:09] Selected: Pizza - $12.99
+[2025-08-30 02:38:09] Action: Selected Pizza
+[2025-08-30 02:38:10] Selected: Pizza - $12.99
+[2025-08-30 02:38:10] Action: Selected Pizza
+[2025-08-30 02:38:10] Selected: Pizza - $12.99
+[2025-08-30 02:38:10] Action: Selected Pizza
+[2025-08-30 02:38:11] Selected: Pizza - $12.99
+[2025-08-30 02:38:11] Action: Selected Pizza
+[2025-08-30 02:38:12] Selected: Pizza - $12.99
+[2025-08-30 02:38:12] Action: Selected Pizza
+[2025-08-30 02:38:13] Selected: Pizza - $12.99
+[2025-08-30 02:38:13] Action: Selected Pizza
+[2025-08-30 02:38:14] Gesture detected: Peace (confidence: 0.95)
+[2025-08-30 02:38:14] Order saved to orders/order_20250830_023814.json
+[2025-08-30 02:38:14] Order confirmed! Total: $155.88
+[2025-08-30 02:38:14] Action: Order confirmed
+[2025-08-30 02:38:15] Order saved to orders/order_20250830_023815.json
+[2025-08-30 02:38:15] Order confirmed! Total: $155.88
+[2025-08-30 02:38:15] Action: Order confirmed
+[2025-08-30 02:38:16] Order saved to orders/order_20250830_023816.json
+[2025-08-30 02:38:16] Order confirmed! Total: $155.88
+[2025-08-30 02:38:16] Action: Order confirmed
+[2025-08-30 02:38:17] Order saved to orders/order_20250830_023817.json
+[2025-08-30 02:38:17] Order confirmed! Total: $155.88
+[2025-08-30 02:38:17] Action: Order confirmed
+[2025-08-30 02:38:18] Order saved to orders/order_20250830_023818.json
+[2025-08-30 02:38:18] Order confirmed! Total: $155.88
+[2025-08-30 02:38:18] Action: Order confirmed
+[2025-08-30 02:38:19] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:38:19] Selected: Pizza - $12.99
+[2025-08-30 02:38:19] Action: Selected Pizza
+[2025-08-30 02:38:20] Selected: Pizza - $12.99
+[2025-08-30 02:38:20] Action: Selected Pizza
+[2025-08-30 02:38:21] Selected: Pizza - $12.99
+[2025-08-30 02:38:21] Action: Selected Pizza
+[2025-08-30 02:38:22] Selected: Pizza - $12.99
+[2025-08-30 02:38:22] Action: Selected Pizza
+[2025-08-30 02:38:23] Selected: Pizza - $12.99
+[2025-08-30 02:38:23] Action: Selected Pizza
+[2025-08-30 02:38:24] Selected: Pizza - $12.99
+[2025-08-30 02:38:24] Action: Selected Pizza
+[2025-08-30 02:38:25] Selected: Pizza - $12.99
+[2025-08-30 02:38:25] Action: Selected Pizza
+[2025-08-30 02:38:26] Selected: Pizza - $12.99
+[2025-08-30 02:38:26] Action: Selected Pizza
+[2025-08-30 02:38:26] Selected: Pizza - $12.99
+[2025-08-30 02:38:27] Action: Selected Pizza
+[2025-08-30 02:38:27] Selected: Pizza - $12.99
+[2025-08-30 02:38:28] Action: Selected Pizza
+[2025-08-30 02:38:28] Gesture detected: Peace (confidence: 0.95)
+[2025-08-30 02:38:29] Order saved to orders/order_20250830_023829.json
+[2025-08-30 02:38:29] Order confirmed! Total: $285.78
+[2025-08-30 02:38:29] Action: Order confirmed
+[2025-08-30 02:38:30] Order saved to orders/order_20250830_023829.json
+[2025-08-30 02:38:30] Order confirmed! Total: $285.78
+[2025-08-30 02:38:30] Action: Order confirmed
+[2025-08-30 02:38:31] Order saved to orders/order_20250830_023831.json
+[2025-08-30 02:38:31] Order confirmed! Total: $285.78
+[2025-08-30 02:38:31] Action: Order confirmed
+[2025-08-30 02:38:32] Order saved to orders/order_20250830_023831.json
+[2025-08-30 02:38:32] Order confirmed! Total: $285.78
+[2025-08-30 02:38:32] Action: Order confirmed
+[2025-08-30 02:38:32] Order saved to orders/order_20250830_023832.json
+[2025-08-30 02:38:32] Order confirmed! Total: $285.78
+[2025-08-30 02:38:32] Action: Order confirmed
+[2025-08-30 02:38:33] Order saved to orders/order_20250830_023833.json
+[2025-08-30 02:38:34] Order confirmed! Total: $285.78
+[2025-08-30 02:38:34] Action: Order confirmed
+[2025-08-30 02:38:34] Order saved to orders/order_20250830_023834.json
+[2025-08-30 02:38:35] Order confirmed! Total: $285.78
+[2025-08-30 02:38:35] Action: Order confirmed
+[2025-08-30 02:38:35] Order saved to orders/order_20250830_023835.json
+[2025-08-30 02:38:35] Order confirmed! Total: $285.78
+[2025-08-30 02:38:35] Action: Order confirmed
+[2025-08-30 02:38:36] Order saved to orders/order_20250830_023836.json
+[2025-08-30 02:38:36] Order confirmed! Total: $285.78
+[2025-08-30 02:38:36] Action: Order confirmed
+[2025-08-30 02:38:37] Order saved to orders/order_20250830_023837.json
+[2025-08-30 02:38:37] Order confirmed! Total: $285.78
+[2025-08-30 02:38:37] Action: Order confirmed
+[2025-08-30 02:38:38] Order saved to orders/order_20250830_023838.json
+[2025-08-30 02:38:38] Order confirmed! Total: $285.78
+[2025-08-30 02:38:38] Action: Order confirmed
+[2025-08-30 02:38:39] Order saved to orders/order_20250830_023839.json
+[2025-08-30 02:38:39] Order confirmed! Total: $285.78
+[2025-08-30 02:38:39] Action: Order confirmed
+[2025-08-30 02:38:40] Order saved to orders/order_20250830_023840.json
+[2025-08-30 02:38:40] Order confirmed! Total: $285.78
+[2025-08-30 02:38:40] Action: Order confirmed
+[2025-08-30 02:38:41] Order saved to orders/order_20250830_023841.json
+[2025-08-30 02:38:41] Order confirmed! Total: $285.78
+[2025-08-30 02:38:41] Action: Order confirmed
+[2025-08-30 02:38:42] Order saved to orders/order_20250830_023842.json
+[2025-08-30 02:38:42] Order confirmed! Total: $285.78
+[2025-08-30 02:38:42] Action: Order confirmed
+[2025-08-30 02:38:43] Order saved to orders/order_20250830_023843.json
+[2025-08-30 02:38:43] Order confirmed! Total: $285.78
+[2025-08-30 02:38:43] Action: Order confirmed
+[2025-08-30 02:38:43] Order saved to orders/order_20250830_023843.json
+[2025-08-30 02:38:43] Order confirmed! Total: $285.78
+[2025-08-30 02:38:43] Action: Order confirmed
+[2025-08-30 02:38:44] Order saved to orders/order_20250830_023844.json
+[2025-08-30 02:38:44] Order confirmed! Total: $285.78
+[2025-08-30 02:38:45] Action: Order confirmed
+[2025-08-30 02:38:46] Order saved to orders/order_20250830_023846.json
+[2025-08-30 02:38:46] Order confirmed! Total: $285.78
+[2025-08-30 02:38:46] Action: Order confirmed
+[2025-08-30 02:38:47] Order saved to orders/order_20250830_023847.json
+[2025-08-30 02:38:47] Order confirmed! Total: $285.78
+[2025-08-30 02:38:47] Action: Order confirmed
+[2025-08-30 02:38:48] Order saved to orders/order_20250830_023847.json
+[2025-08-30 02:38:48] Order confirmed! Total: $285.78
+[2025-08-30 02:38:48] Action: Order confirmed
+[2025-08-30 02:38:49] Order saved to orders/order_20250830_023849.json
+[2025-08-30 02:38:49] Order confirmed! Total: $285.78
+[2025-08-30 02:38:49] Action: Order confirmed
+[2025-08-30 02:38:50] Order saved to orders/order_20250830_023850.json
+[2025-08-30 02:38:50] Order confirmed! Total: $285.78
+[2025-08-30 02:38:50] Action: Order confirmed
+[2025-08-30 02:38:50] Order saved to orders/order_20250830_023850.json
+[2025-08-30 02:38:50] Order confirmed! Total: $285.78
+[2025-08-30 02:38:50] Action: Order confirmed
+[2025-08-30 02:38:51] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:38:52] Selected: Pizza - $12.99
+[2025-08-30 02:38:52] Action: Selected Pizza
+[2025-08-30 02:38:52] Gesture detected: Peace (confidence: 0.95)
+[2025-08-30 02:38:53] Order saved to orders/order_20250830_023853.json
+[2025-08-30 02:38:53] Order confirmed! Total: $298.77
+[2025-08-30 02:38:53] Action: Order confirmed
+[2025-08-30 02:38:54] Order saved to orders/order_20250830_023853.json
+[2025-08-30 02:38:54] Order confirmed! Total: $298.77
+[2025-08-30 02:38:54] Action: Order confirmed
+[2025-08-30 02:38:54] Order saved to orders/order_20250830_023854.json
+[2025-08-30 02:38:55] Order confirmed! Total: $298.77
+[2025-08-30 02:38:55] Action: Order confirmed
+[2025-08-30 02:38:55] Order saved to orders/order_20250830_023855.json
+[2025-08-30 02:38:55] Order confirmed! Total: $298.77
+[2025-08-30 02:38:56] Action: Order confirmed
+[2025-08-30 02:38:56] Order saved to orders/order_20250830_023856.json
+[2025-08-30 02:38:56] Order confirmed! Total: $298.77
+[2025-08-30 02:38:57] Action: Order confirmed
+[2025-08-30 02:38:57] Order saved to orders/order_20250830_023857.json
+[2025-08-30 02:38:57] Order confirmed! Total: $298.77
+[2025-08-30 02:38:57] Action: Order confirmed
+[2025-08-30 02:38:58] Gesture detected: Fist (confidence: 0.90)
+[2025-08-30 02:38:58] Selected: Pizza - $12.99
+[2025-08-30 02:38:58] Action: Selected Pizza
+[2025-08-30 02:38:59] Selected: Pizza - $12.99
+[2025-08-30 02:38:59] Action: Selected Pizza
+[2025-08-30 02:39:00] Selected: Pizza - $12.99
+[2025-08-30 02:39:00] Action: Selected Pizza
+[2025-08-30 02:39:01] Selected: Pizza - $12.99
+[2025-08-30 02:39:01] Action: Selected Pizza
+[2025-08-30 02:39:01] Selected: Pizza - $12.99
+[2025-08-30 02:39:01] Action: Selected Pizza
+[2025-08-30 02:39:02] Selected: Pizza - $12.99
+[2025-08-30 02:39:02] Action: Selected Pizza
+[2025-08-30 02:39:03] Beautiful menu camera stopped

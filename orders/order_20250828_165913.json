@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-08-28T16:59:13.616058",
+  "items": [
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Pizza",
+      "price": 12.99,
+      "description": "Delicious cheese pizza"
+    },
+    {
+      "name": "Burger",
+      "price": 9.99,
+      "description": "Juicy beef burger with fries"
+    },
+    {
+      "name": "Burger",
+      "price": 9.99,
+      "description": "Juicy beef burger with fries"
+    },
+    {
+      "name": "Burger",
+      "price": 9.99,
+      "description": "Juicy beef burger with fries"
+    },
+    {
+      "name": "Burger",
+      "price": 9.99,
+      "description": "Juicy beef burger with fries"
+    },
+    {
+      "name": "Burger",
+      "price": 9.99,
+      "description": "Juicy beef burger with fries"
+    }
+  ],
+  "total_cost": 75.92999999999999,
+  "status": "confirmed"
+}
